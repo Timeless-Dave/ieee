@@ -6,30 +6,24 @@
 
 # Dog Walking
 
-![Alt text](Images/Dog%20Walking%201.png)
-![Alt text](Images/Dog%20Walking%202.png)
+**Problem Statement:** [dogwalking.pdf](solutionset/dogwalking.pdf)
 
-[Answer](Codes/dogwalking.py)
+**Solution:** [dogwalking.py](problemset/dogwalking.py)
 
 <br/><hr>
 
 # Ellipse Art
 
-![Alt text](Images/Ellipse%20Art%201.png)
-![Alt text](Images/Ellipse%20Art%202.png)
-![Alt text](Images/Ellipse%20Art%203.png)
+**Problem Statement:** [ellipseart.pdf](solutionset/ellipseart.pdf)
 
-[Answer](Codes/ellipseart.py)
+**Solution:** [ellipseart.py](problemset/ellipseart.py)
 
 <br/><hr>
 
 # Memory Management
 
-![Alt text](Images/Memory%20Management%201.png)
-![Alt text](Images/Memory%20Management%202.png)
-![Alt text](Images/Memory%20Management%203.png)
-![Alt text](Images/Memory%20Management%204.png)
+**Problem Statement:** [memorymanagement.pdf](solutionset/memorymanagement.pdf)
 
-[Answer](Codes/memorymanagement.py)
+**Solution:** [memorymanagement.py](problemset/memorymanagement.py)
 
 <br/><hr>

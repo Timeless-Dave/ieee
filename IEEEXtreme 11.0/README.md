@@ -25,195 +25,169 @@
 
 # Blackgate Penitentiary
 
-![Alt text](Images/Blackgate%20Penitentiary%201.png)
-![Alt text](Images/Blackgate%20Penitentiary%202.png)
+**Problem Statement:** [blackgate.pdf](solutionset/blackgate.pdf)
 
-[Answer](Codes/blackgate.py)
+**Solution:** [blackgate.py](problemset/blackgate.py)
 
 <br/><hr>
 
 # Running Up Stairs
 
-![Alt text](Images/Running%20Up%20Stairs%201.png)
-![Alt text](Images/Running%20Up%20Stairs%202.png)
+**Problem Statement:** [stairs.pdf](solutionset/stairs.pdf)
 
-[Answer](Codes/stairs.py)
+**Solution:** [stairs.py](problemset/stairs.py)
 
 <br/><hr>
 
 # Rumour
 
-![Alt text](Images/Rumour%201.png)
-![Alt text](Images/Rumour%202.png)
+**Problem Statement:** [rumour.pdf](solutionset/rumour.pdf)
 
-[Answer](Codes/rumour.py) <br>
-[Better answer](Codes/rumour2.py)
+**Solution:** [rumour.py](problemset/rumour.py) <br>
+**Better solution:** [rumour2.py](problemset/rumour2.py)
 
 <br/><hr>
 
 # Fibonacci
 
-![Alt text](Images/Fibonacci%201.png)
-![Alt text](Images/Fibonacci%202.png)
+**Problem Statement:** [fibonacci.pdf](solutionset/fibonacci.pdf)
 
-[Answer](Codes/fibonacci.py)
+**Solution:** [fibonacci.py](problemset/fibonacci.py)
 
 <br/><hr>
 
 # BeetleBag
 
-![Alt text](Images/BeetleBag%201.png)
-![Alt text](Images/BeetleBag%202.png)
-![Alt text](Images/BeetleBag%203.png)
+**Problem Statement:** [beetlebag.pdf](solutionset/beetlebag.pdf)
 
-[Answer](Codes/beetlebag.py)
+**Solution:** [beetlebag.py](problemset/beetlebag.py)
 
 <br/><hr>
 
 # Aeneas' cryptographic disc (4th c. B.C.)
 
-![Alt text](Images/Aeneas'%20cryptographic%20disc%20(4th%20c.%20B.C.)%201.png)
-![Alt text](Images/Aeneas'%20cryptographic%20disc%20(4th%20c.%20B.C.)%202.png)
-![Alt text](Images/Aeneas'%20cryptographic%20disc%20(4th%20c.%20B.C.)%203.png)
+**Problem Statement:** [cryptographicdisc.pdf](solutionset/cryptographicdisc.pdf)
 
-[Answer](Codes/cryptographicdisc.py)
+**Solution:** [cryptographicdisc.py](problemset/cryptographicdisc.py)
 
 <br/><hr>
 
 # RecXor
 
-![Alt text](Images/RecXor%201.png)
-![Alt text](Images/RecXor%202.png)
+**Problem Statement:** [recxor.pdf](solutionset/recxor.pdf)
 
-[Answer](Codes/recxor.py)
+**Solution:** [recxor.py](problemset/recxor.py)
 
 <br/><hr>
 
 # Elementary
 
-![Alt text](Images/Elementary%201.png)
-![Alt text](Images/Elementary%202.png)
-![Alt text](Images/Elementary%203.png)
+**Problem Statement:** [elementary.pdf](solutionset/elementary.pdf)
 
-[Answer](Codes/elementary.py)
+**Solution:** [elementary.py](problemset/elementary.py)
 
 <br/><hr>
 
 # Preparing for Xtreme 12.0
 
-![Alt text](Images/Preparing%20for%20Xtreme%2012.0%201.png)
-![Alt text](Images/Preparing%20for%20Xtreme%2012.0%202.png)
+**Problem Statement:** [preparingforxtreme.pdf](solutionset/preparingforxtreme.pdf)
 
-[Answer](Codes/preparingforxtreme.py)
+**Solution:** [preparingforxtreme.py](problemset/preparingforxtreme.py)
 
 <br/><hr>
 
 # Vangelis the Batbear and the Bubbles challenge
 
-![Alt text](Images/Vangelis%20the%20Batbear%20and%20the%20Bubbles%20challenge%201.png)
-![Alt text](Images/Vangelis%20the%20Batbear%20and%20the%20Bubbles%20challenge%202.png)
+**Problem Statement:** [vangelisandbubbles.pdf](solutionset/vangelisandbubbles.pdf)
 
-[Answer](Codes/vangelisandbubbles.py)
+**Solution:** [vangelisandbubbles.py](problemset/vangelisandbubbles.py)
 
 <br/><hr>
 
 # Pyramid
 
-![Alt text](Images/Pyramid%201.png)
-![Alt text](Images/Pyramid%202.png)
+**Problem Statement:** [pyramid.pdf](solutionset/pyramid.pdf)
 
-[Answer](Codes/pyramid.py)
+**Solution:** [pyramid.py](problemset/pyramid.py)
 
 <br/><hr>
 
 # Lion Territory
 
-![Alt text](Images/Lion%20Territory.png)
+**Problem Statement:** [lionterritory.pdf](solutionset/lionterritory.pdf)
 
-[Answer](Codes/lionterritory.py)
+**Solution:** [lionterritory.py](problemset/lionterritory.py)
 
 <br/><hr>
 
 # Math Challenge
 
-![Alt text](Images/Math%20Challenge.png)
+**Problem Statement:** [mathchallenge.pdf](solutionset/mathchallenge.pdf)
 
-[Answer](Codes/mathchallenge.py)
+**Solution:** [mathchallenge.py](problemset/mathchallenge.py)
 
 <br/><hr>
 
 # Gotta Catch 'Em All
 
-![Alt text](Images/Gotta%20Catch%20'Em%20All%201.png)
-![Alt text](Images/Gotta%20Catch%20'Em%20All%202.png)
+**Problem Statement:** [gottacatchemall.pdf](solutionset/gottacatchemall.pdf)
 
-[Answer](Codes/gottacatchemall.py)
+**Solution:** [gottacatchemall.py](problemset/gottacatchemall.py)
 
 <br/><hr>
 
 # Octopuses with Watches
 
-![Alt text](Images/Octopuses%20with%20Watches%201.png)
-![Alt text](Images/Octopuses%20with%20Watches%202.png)
+**Problem Statement:** [octopus.pdf](solutionset/octopus.pdf)
 
-[Answer](Codes/octopus.py)
+**Solution:** [octopus.py](problemset/octopus.py)
 
 <br/><hr>
 
 # Quipu Function
 
-![Alt text](Images/Quipu%20Function%201.png)
-![Alt text](Images/Quipu%20Function%202.png)
+**Problem Statement:** [quipufunction.pdf](solutionset/quipufunction.pdf)
 
-[Answer](Codes/quipufunction.py)
+**Solution:** [quipufunction.py](problemset/quipufunction.py)
 
 <br/><hr>
 
 # Mister Counter
 
-![Alt text](Images/Mister%20Counter%201.png)
-![Alt text](Images/Mister%20Counter%202.png)
+**Problem Statement:** [mistercounter.pdf](solutionset/mistercounter.pdf)
 
-[Answer](Codes/mistercounter.py)
+**Solution:** [mistercounter.py](problemset/mistercounter.py)
 
 <br/><hr>
 
 # Odd Cycle Check
 
-![Alt text](Images/Odd%20Cycle%20Check%201.png)
-![Alt text](Images/Odd%20Cycle%20Check%202.png)
-![Alt text](Images/Odd%20Cycle%20Check%203.png)
-![Alt text](Images/Odd%20Cycle%20Check%204.png)
-![Alt text](Images/Odd%20Cycle%20Check%205.png)
-![Alt text](Images/Odd%20Cycle%20Check%206.png)
+**Problem Statement:** [oddcyclecheck.pdf](solutionset/oddcyclecheck.pdf)
 
-[Answer](Codes/oddcyclecheck.py)
+**Solution:** [oddcyclecheck.py](problemset/oddcyclecheck.py)
 
 <br/><hr>
 
 # The Fast and the Curious
 
-![Alt text](Images/The%20Fast%20and%20the%20Curious%201.png)
-![Alt text](Images/The%20Fast%20and%20the%20Curious%202.png)
+**Problem Statement:** [fastandcurious.pdf](solutionset/fastandcurious.pdf)
 
-[Answer](Codes/fastandcurious.py)
+**Solution:** [fastandcurious.py](problemset/fastandcurious.py)
 
 <br/><hr>
 
 # Maximum Sum
 
-![Alt text](Images/Maximum%20Sum%201.png)
-![Alt text](Images/Maximum%20Sum%202.png)
+**Problem Statement:** [maximumsum.pdf](solutionset/maximumsum.pdf)
 
-[Answer](Codes/maximumsum.py)
+**Solution:** [maximumsum.py](problemset/maximumsum.py)
 
 <br/><hr>
 
 # Jarawi and The Interview
 
-![Alt text](Images/Jarawi%20and%20The%20Interview%201.png)
-![Alt text](Images/Jarawi%20and%20The%20Interview%202.png)
+**Problem Statement:** [jarawi.pdf](solutionset/jarawi.pdf)
 
-[Answer](Codes/jarawi.py)
+**Solution:** [jarawi.py](problemset/jarawi.py)
 
 <br/><hr>

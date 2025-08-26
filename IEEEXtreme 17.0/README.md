@@ -7,39 +7,32 @@
 
 # Caesar Redux
 
-![Alt text](Images/Caesar%20Redux%201.png)
-![Alt text](Images/Caesar%20Redux%202.png)
+**Problem Statement:** [caesarredux.pdf](solutionset/caesarredux.pdf)
 
-[Answer](Codes/caesarredux.py)
+**Solution:** [caesarredux.py](problemset/caesarredux.py)
 
 <br/><hr>
 
 # Restaurant Cipher
 
-![Alt text](Images/Restaurant%20Cipher%201.png)
-![Alt text](Images/Restaurant%20Cipher%202.png)
+**Problem Statement:** [restaurantcipher.pdf](solutionset/restaurantcipher.pdf)
 
-[Answer](Codes/restaurantcipher.py)
+**Solution:** [restaurantcipher.py](problemset/restaurantcipher.py)
 
 <br/><hr>
 
 # War Games
 
-![Alt text](Images/War%20Games%201.png)
-![Alt text](Images/War%20Games%202.png)
+**Problem Statement:** [wargames.pdf](solutionset/wargames.pdf)
 
-[Answer](Codes/wargames.py)
+**Solution:** [wargames.py](problemset/wargames.py)
 
 <br/><hr>
 
 # Programmer's Poem
 
-![Alt text](Images/Programmer's%20Poem%201.png)
-![Alt text](Images/Programmer's%20Poem%202.png)
-![Alt text](Images/Programmer's%20Poem%203.png)
-![Alt text](Images/Programmer's%20Poem%204.png)
-![Alt text](Images/Programmer's%20Poem%205.png)
+**Problem Statement:** [programmerpoem.pdf](solutionset/programmerpoem.pdf)
 
-[Answer](Codes/programmerpoem.py)
+**Solution:** [programmerpoem.py](problemset/programmerpoem.py)
 
 <br/><hr>

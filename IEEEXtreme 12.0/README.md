@@ -10,72 +10,56 @@
 
 # Magic Spell
 
-![Alt text](Images/Magic%20Spell.png)
+**Problem Statement:** [magicspell.pdf](solutionset/magicspell.pdf)
 
-[Answer](Codes/magicspell.py)
+**Solution:** [magicspell.py](problemset/magicspell.py)
 
 <br/><hr>
 
 # Lemons
 
-![Alt text](Images/Lemons%201.png)
-![Alt text](Images/Lemons%202.png)
+**Problem Statement:** [lemons.pdf](solutionset/lemons.pdf)
 
-[Answer](Codes/lemons.py)
+**Solution:** [lemons.py](problemset/lemons.py)
 
 <br/><hr>
 
 # Troll Coder
 
-![Alt text](Images/Troll%20Coder%201.png)
-![Alt text](Images/Troll%20Coder%202.png)
+**Problem Statement:** [trollcoder.pdf](solutionset/trollcoder.pdf)
 
-[Answer](Codes/trollcoder.py)
+**Solution:** [trollcoder.py](problemset/trollcoder.py)
 
 <br/><hr>
 
 # Bit Soccer
 
-![Alt text](Images/Bit%20Soccer%201.png)
-![Alt text](Images/Bit%20Soccer%202.png)
+**Problem Statement:** [bitsoccer.pdf](solutionset/bitsoccer.pdf)
 
-[Answer](Codes/bitsoccer.py)
-
-<br/><hr>
-
-# Barrett Reduction
-
-![Alt text](Images/Barrett%20Reduction%201.png)
-![Alt text](Images/Barrett%20Reduction%202.png)
-
-[Answer](Codes/barrettreduction.py)
+**Solution:** [bitsoccer.py](problemset/bitsoccer.py)
 
 <br/><hr>
 
 # Barrett Reduction
 
-![Alt text](Images/Barrett%20Reduction%201.png)
-![Alt text](Images/Barrett%20Reduction%202.png)
+**Problem Statement:** [barrettreduction.pdf](solutionset/barrettreduction.pdf)
 
-[Answer](Codes/barrettreduction.py)
+**Solution:** [barrettreduction.py](problemset/barrettreduction.py)
 
 <br/><hr>
 
 # Troll Coder - Escape
 
-![Alt text](Images/Troll%20Coder%20-%20Escape%201.png)
-![Alt text](Images/Troll%20Coder%20-%20Escape%202.png)
+**Problem Statement:** [escape.pdf](solutionset/escape.pdf)
 
-[Answer](Codes/escape.py)
+**Solution:** [escape.py](problemset/escape.py)
 
 <br/><hr>
 
 # Bear Sums
 
-![Alt text](Images/Bear%20Sums%201.png)
-![Alt text](Images/Bear%20Sums%202.png)
-![Alt text](Images/Bear%20Sums%203.png)
+**Problem Statement:** [bearsums.pdf](solutionset/bearsums.pdf)
 
-[Answer](Codes/bearsums.py)
+**Solution:** [bearsums.py](problemset/bearsums.py)
 
 <br/><hr>

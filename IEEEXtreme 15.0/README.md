@@ -5,19 +5,17 @@
 
 # Xtreme Winners
 
-![Alt text](Images/Xtreme%20Winners%201.png)
-![Alt text](Images/Xtreme%20Winners%202.png)
+**Problem Statement:** [xtremewinners.pdf](solutionset/xtremewinners.pdf)
 
-[Answer (Python - 72.73%)](Codes/xtremewinners.py) <br>
-[Answer (Ruby - 93.02%)](Codes/xtremewinners.rb)
+**Solution (Python - 72.73%):** [xtremewinners.py](problemset/xtremewinners.py) <br>
+**Solution (Ruby - 93.02%):** [xtremewinners.rb](problemset/xtremewinners.rb)
 
 <br/><hr>
 
 # Rigged Dice
 
-![Alt text](Images/Rigged%20Dice%201.png)
-![Alt text](Images/Rigged%20Dice%202.png)
+**Problem Statement:** [riggeddice.pdf](solutionset/riggeddice.pdf)
 
-[Answer](Codes/riggeddice.py)
+**Solution:** [riggeddice.py](problemset/riggeddice.py)
 
 <br/><hr>

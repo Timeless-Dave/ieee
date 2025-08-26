@@ -5,19 +5,16 @@
 
 # Two Fridges
 
-![Alt Text](Images/Two%20Fridges%201.png)
-![Alt Text](Images/Two%20Fridges%202.png)
+**Problem Statement:** [twofridges.pdf](solutionset/twofridges.pdf)
 
-[Answer](Codes/twofridges.py)
+**Solution:** [twofridges.py](problemset/twofridges.py)
 
 <br/><hr>
 
 # Stick
 
-![Alt Text](Images/Stick%201.png)
-![Alt Text](Images/Stick%202.png)
-![Alt Text](Images/Stick%203.png)
+**Problem Statement:** [stick.pdf](solutionset/stick.pdf)
 
-[Answer](Codes/stick.py)
+**Solution:** [stick.py](problemset/stick.py)
 
 <br/><hr>

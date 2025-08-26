@@ -10,68 +10,56 @@
 
 # Mosaic Decoration I
 
-![Alt text](Images/Mosaic%20Decoration%20I%20-%201.png)
-![Alt text](Images/Mosaic%20Decoration%20I%20-%202.png)
+**Problem Statement:** [mosaic_I.pdf](solutionset/mosaic_I.pdf)
 
-[Answer](Codes/mosaic_I.py)
+**Solution:** [mosaic_I.py](problemset/mosaic_I.py)
 
 <br/><hr>
 
 # Mosaic Decoration II
 
-![Alt text](Images/Mosaic%20Decoration%20II%20-%201.png)
-![Alt text](Images/Mosaic%20Decoration%20II%20-%202.png)
-![Alt text](Images/Mosaic%20Decoration%20II%20-%203.png)
+**Problem Statement:** [mosaic_II.pdf](solutionset/mosaic_II.pdf)
 
-[Answer](Codes/mosaic_II.py)
+**Solution:** [mosaic_II.py](problemset/mosaic_II.py)
 
 <br/><hr>
 
 # Hotel Wiring
 
-![Alt text](Images/Hotel%20Wiring%201.png)
-![Alt text](Images/Hotel%20Wiring%202.png)
+**Problem Statement:** [hotelwiring.pdf](solutionset/hotelwiring.pdf)
 
-[Answer](Codes/hotelwiring.py)
+**Solution:** [hotelwiring.py](problemset/hotelwiring.py)
 
 <br/><hr>
 
 # Coupon Codes
 
-![Alt text](Images/Coupon%20Codes%201.png)
-![Alt text](Images/Coupon%20Codes%202.png)
+**Problem Statement:** [couponcodes.pdf](solutionset/couponcodes.pdf)
 
-[Answer](Codes/couponcodes.py)
+**Solution:** [couponcodes.py](problemset/couponcodes.py)
 
 <br/><hr>
 
 # Crafting Wooden Tables
 
-![Alt text](Images/Crafting%20Wooden%20Tables%201.png)
-![Alt text](Images/Crafting%20Wooden%20Tables%202.png)
+**Problem Statement:** [craftingwoodentables.pdf](solutionset/craftingwoodentables.pdf)
 
-[Answer](Codes/craftingwoodentables.py)
+**Solution:** [craftingwoodentables.py](problemset/craftingwoodentables.py)
 
 <br/><hr>
 
 # Rotational Lights
 
-![Alt text](Images/Rotational%20Lights%201.png)
-![Alt text](Images/Rotational%20Lights%202.png)
-![Alt text](Images/Rotational%20Lights%203.png)
-![Alt text](Images/Rotational%20Lights%204.png)
+**Problem Statement:** [rotationallights.pdf](solutionset/rotationallights.pdf)
 
-[Answer](Codes/rotationallights.py)
+**Solution:** [rotationallights.py](problemset/rotationallights.py)
 
 <br/><hr>
 
 # Furin Back
 
-![Alt text](Images/Furin%20Back%201.png)
-![Alt text](Images/Furin%20Back%202.png)
-![Alt text](Images/Furin%20Back%203.png)
-![Alt text](Images/Furin%20Back%204.png)
+**Problem Statement:** [furinback.pdf](solutionset/furinback.pdf)
 
-[Answer](Codes/furinback.py)
+**Solution:** [furinback.py](problemset/furinback.py)
 
 <br/><hr>
